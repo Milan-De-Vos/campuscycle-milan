@@ -187,6 +187,9 @@ export function BookingForm(props: BookingFormProps) {
         </div>
 
        <RepairChoice repairs={props.repairs} />
+       <p className="mt-1 text-sm text-gray-600">
+  (Select one or more repairs you need for your bike.)
+</p>
 
         {/* The trap field: name="extra" is TRAP_FIELD in src/tasks/book-slot/guards.ts (keep the two the
             same). People never see it, a screen reader skips it (aria-hidden) and Tab never reaches it
